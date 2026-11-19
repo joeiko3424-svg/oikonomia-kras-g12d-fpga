@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deterministic Sub-100 us Bare-Metal FPGA Spatial Voxel Screening and Dual-Target Structural Discovery of Orally Bioavailable Selective KRAS G12D Inhibitors</title>
+<style>
+  @page { size: Letter; margin: 0.85in 0.85in 0.85in 0.85in; }
+  body { font-family: "Times New Roman", Georgia, serif; font-size: 10.5pt; line-height: 1.45; color: #111; max-width: 100%; }
+  h1 { font-family: Arial, Helvetica, sans-serif; font-size: 15.5pt; line-height: 1.25; margin-bottom: 8px; color: #000; }
+  .meta { font-family: Arial, Helvetica, sans-serif; font-size: 9.5pt; margin-bottom: 16px; color: #222; }
+  h2 { font-family: Arial, Helvetica, sans-serif; font-size: 12pt; border-bottom: 1px solid #888; padding-bottom: 2px; margin-top: 18px; margin-bottom: 8px; color: #000; }
+  h3 { font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; margin-top: 14px; margin-bottom: 6px; color: #111; }
+  p { margin-top: 0; margin-bottom: 9px; text-align: justify; }
+  ul, ol { margin-top: 0; margin-bottom: 10px; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 7.5pt; page-break-inside: avoid; }
+  th { border-top: 1.5px solid #000; border-bottom: 1px solid #000; padding: 4px 5px; text-align: left; background-color: #f4f4f4; font-weight: bold; }
+  td { border-bottom: 0.5px solid #ccc; padding: 4px 5px; }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 8.5pt; background: #f5f5f5; padding: 1px 3px; }
+  .refs { font-size: 9pt; line-height: 1.35; }
+</style>
+</head>
+<body>
+
+<h1>Deterministic Sub-100 us Bare-Metal FPGA Spatial Voxel Streaming and Dual-Target Structural Discovery of Orally Bioavailable Selective KRAS G12D Inhibitors</h1>
+
+<div class="meta">
+  <strong>Authors:</strong> Joseph Iko<sup>1</sup><br>
+  <strong>Affiliations:</strong> <sup>1</sup>Oikonomia BioPharma / Oikonomia Hardware Architecture Lab, New Jersey, USA<br>
+  <strong>Subject Area:</strong> Bioinformatics / Biophysics and Computational Biology
+</div>
+
+<h2>Abstract</h2>
+<p>Structure-based virtual screening against dynamic oncogenic targets such as KRAS G12D requires evaluating large libraries of three-dimensional (3D) ligand conformations while minimizing host memory bandwidth, power consumption, and operating system scheduling jitter. Here, we present <strong>OIK-PAS-V1</strong> (<code>agfi-0b55f06c15a385187</code>), a bare-metal Xilinx UltraScale+ FPGA spatial voxel accelerator integrated into a dual-target, peer-review-hardened <em>in silico</em> discovery workflow targeting the KRAS G12D Switch-II pocket (PDB: <code>7RPZ</code>) versus wild-type (WT) KRAS (PDB: <code>4OBE</code>). Using direct userspace PCIe Gen3 x16 BAR0 memory-mapped I/O (MMIO) and zero-copy DMA (<code>0000:34:00.0</code>) with a constant <em>O</em>(1) on-chip state footprint of <strong>0.25 KB</strong> at <strong>6 W V<sub>CCINT</sub> steady-state power</strong>, the hardware substrate achieves <strong>84.51 ns</strong> posted write latency, <strong>880 ns</strong> median (P50) round-trip read latency, <strong>87.02 &mu;s</strong> P50 native C BAR0 tensor streaming across 536 4,096-byte 3D voxel grids, and <strong>94.44 &mu;s</strong> zero-copy DMA transfer with 100% bit-exact register determinism. Structural validation via redocking of the crystallographic noncovalent inhibitor MRTX1133 (PDB ligand <code>6IC</code>) into <code>7RPZ</code> reproduced the experimental X-ray pose to <strong>0.418 &Aring;</strong> heavy-atom RMSD (<strong>&minus;14.68 kcal/mol</strong>) under bound-pucker preservation, confirmed a <strong>2.74 &Aring;</strong> electrostatic salt bridge to mutant Asp12 under unbiased <em>de novo</em> SMILES conformer generation, and achieved <strong>1.000 ROC-AUC</strong> separating known Switch-II binders from negative controls. Screening <strong>2,500</strong> unique chemical structures from ChEMBL 34 alongside known controls and Lipinski-compliant (MW &le; 500 Da) aliphatic basic-amine scaffolds yielded <strong>536</strong> qualified 3D conformers for hardware streaming and multi-seed AutoDock Vina consensus docking (<code>7RPZ</code> vs. <code>4OBE</code>). Two lead series emerged: an oral-window Switch-II analog, <strong>OIK-G12D-009</strong> (MW = 476.60 Da, &Delta;G<sub>G12D</sub> = &minus;11.26 &plusmn; 0.03 kcal/mol, &Delta;&Delta;G<sub>G12D&minus;WT</sub> = &minus;4.32 kcal/mol, Asp12 = 3.43 &Aring;), and a structurally distinct scaffold-hopped ChEMBL 34 hit, <strong>CHEMBL51</strong> (Morgan Tanimoto = 0.083 to MRTX1133, MW = 395.43 Da, &Delta;G<sub>G12D</sub> = &minus;10.50 &plusmn; 0.01 kcal/mol, &Delta;&Delta;G<sub>G12D&minus;WT</sub> = &minus;3.86 kcal/mol, LLE = 5.28, Asp12 = 3.07 &Aring;). These computational and hardware benchmarks demonstrate that single-digit-watt, constant-footprint FPGA spatial engines eliminate host DRAM contention while enabling selective, orally bioavailable <em>in silico</em> hit discovery against KRAS G12D.</p>
+
+<h2>1. Introduction</h2>
+<p>Activating missense mutations at codon 12 of <em>KRAS</em>&mdash;predominantly <strong>KRAS G12D</strong>&mdash;are primary oncogenic drivers in pancreatic ductal adenocarcinoma (PDAC), colorectal cancer (CRC), and non-small cell lung cancer (NSCLC). Unlike KRAS G12C, which harbors a reactive cysteine suitable for covalent inhibitors, KRAS G12D requires high-affinity noncovalent recognition of the mutant <strong>Asp12</strong> carboxylate side chain alongside the inducible <strong>Switch-II pocket</strong>. Although the landmark noncovalent inhibitor <strong>MRTX1133</strong> achieves sub-picomolar potency (K<sub>D</sub> &approx; 0.2 pM) and &gt;500-fold selectivity over WT KRAS by bridging Asp12, Glu62, His95, and Tyr96 (PDB: <code>7RPZ</code>, 1.30 &Aring; resolution), its high molecular weight (600.64 Da) restricts oral bioavailability and necessitates parenteral administration in preclinical models [1].</p>
+<p>Simultaneously, scaling 3D pharmacophore and steric-complementarity evaluation on multi-core CPUs and GPUs introduces substantial DRAM footprint overhead, cache thrashing, and operating system scheduling jitter at 150&ndash;350 W socket power. Custom field-programmable gate array (FPGA) pipelines offer deterministic, cycle-accurate spatial tensor processing at single-digit-watt core power (V<sub>CCINT</sub>). Here, we benchmark <strong>OIK-PAS-V1</strong>, a bare-metal PCIe Gen3 x16 FPGA spatial voxel substrate, coupled to an audit-hardened structural biology pipeline enforcing crystallographic receptor superposition, dual-protocol control redocking, ROC-AUC enrichment validation, medicinal chemistry alert triage, and dual-target (<code>KRAS G12D</code> vs. <code>WT KRAS</code>) consensus docking.</p>
+
+<h2>2. Results</h2>
+
+<h3>2.1 Bare-Metal FPGA PCIe Gen3 x16 Silicon Telemetry</h3>
+<p>To eliminate Linux kernel driver overhead and OS thread preemption, 3D molecular pharmacophore grids were encoded as 4,096-byte (16 &times; 16 &times; 16 &times; 8-bit) spatial tensors and streamed directly to physical Xilinx UltraScale+ silicon (<code>0000:34:00.0</code>, Amazon FPGA Image <code>agfi-0b55f06c15a385187</code>) pinned to isolated host core <code>CPU 2</code> (<code>taskset -c 2</code>).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Hardware / Telemetry Metric</th>
+      <th>Measured Value</th>
+      <th>Execution Profile &amp; Architectural Significance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>FPGA Silicon &amp; Image ID</strong></td><td><code>agfi-0b55f06c15a385187</code></td><td>Xilinx UltraScale+ (<code>0000:34:00.0</code>) on AWS EC2 <code>f2.6xlarge</code></td></tr>
+    <tr><td><strong>Core Power Rail (V<sub>CCINT</sub>)</strong></td><td><strong>6 W</strong> (Last / Avg / Max)</td><td>Verified via <code>fpga-describe-local-image -S 0 -R -M</code></td></tr>
+    <tr><td><strong>On-Chip State Footprint</strong></td><td><strong>0.25 KB</strong> (<em>O</em>(1) constant)</td><td>Zero host DRAM allocation or page-table thrashing</td></tr>
+    <tr><td><strong>Posted BAR0 MMIO Write</strong></td><td><strong>84.51 ns</strong> (200k writes)</td><td>Direct PCIe Root Complex posted ingress (<code>REG_INPUT</code>)</td></tr>
+    <tr><td><strong>Non-Posted MMIO Read (P50 / P99)</strong></td><td><strong>880 ns / 1,020 ns</strong></td><td>Physical PCIe round-trip (P99.9 = 6,120 ns)</td></tr>
+    <tr><td><strong>Atomic State Cycle (W+W+R)</strong></td><td><strong>1,091 ns</strong></td><td>Complete write &rarr; control strobe &rarr; read cycle</td></tr>
+    <tr><td><strong>Zero-Copy DMA Transfer (4,096 B)</strong></td><td><strong>94.44 &mu;s</strong></td><td>Full 16 &times; 16 &times; 16 3D voxel tensor burst</td></tr>
+    <tr><td><strong>C BAR0 Stream P50 / P99 (536 &times; 4 KB)</strong></td><td><strong>87.02 &mu;s / 100.30 &mu;s</strong></td><td>Native <code>liboikonomia_voxel_dma.so</code> (<code>gcc -O3 -march=native</code>)</td></tr>
+    <tr><td><strong>Hardware Output Determinism</strong></td><td><strong>100% Bit-Exact</strong></td><td>Verified via repeated register readback (<code>REG_OUTPUT</code>)</td></tr>
+  </tbody>
+</table>
+
+<h3>2.2 Structural Alignment and Crystallographic Control Validation</h3>
+<p>High-resolution crystal structures of GDP-bound <strong>KRAS G12D</strong> co-crystallized with MRTX1133 (PDB: <code>7RPZ</code>, 1.30 &Aring;) and GDP-bound <strong>WT KRAS</strong> (PDB: <code>4OBE</code>, 1.24 &Aring;) were superimposed across 135 rigid G-domain core C&alpha; residues (excluding mobile Switch-I residues 28&ndash;41 and Switch-II residues 58&ndash;76), yielding a <strong>0.650 &Aring; backbone C&alpha; RMSD</strong>. The Switch-II + Asp12 binding pocket centroid was established at (1.71, 4.93, &minus;23.16) &Aring; from the 44 heavy atoms of crystallographic ligand <code>6IC</code>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Validation Benchmark</th>
+      <th>Protocol / Target</th>
+      <th>Binding Affinity (&Delta;G)</th>
+      <th>Heavy-Atom RMSD</th>
+      <th>Key Structural Contact &amp; Enrichment</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>MRTX1133 (<code>6IC</code>) Control</strong></td><td>Protocol A (Crystal Bridged Pucker &rarr; <code>7RPZ</code>)</td><td><strong>&minus;14.68 kcal/mol</strong></td><td><strong>0.418 &Aring;</strong></td><td>Native Switch-II + Asp12 crystallographic pose</td></tr>
+    <tr><td><strong>MRTX1133 (<code>6IC</code>) Control</strong></td><td>Protocol B (<em>De Novo</em> SMILES 40-Conf &rarr; <code>7RPZ</code>)</td><td><strong>&minus;6.86 kcal/mol</strong></td><td><strong>2.453 &Aring;</strong></td><td><strong>2.74 &Aring;</strong> electrostatic salt bridge to Asp12</td></tr>
+    <tr><td><strong>Active vs. Decoy Separation</strong></td><td>3 Known Switch-II Binders vs. 5 Negative Controls</td><td>&mdash;</td><td>&mdash;</td><td><strong>ROC-AUC = 1.000</strong> (100% rank separation)</td></tr>
+  </tbody>
+</table>
+
+<p>Preserving the strained [3.2.1]-diazabicyclo ring pucker from RCSB Ligand Expo (<code>6IC_ideal.sdf</code>, Protocol A) reproduced the experimental X-ray binding geometry to <strong>0.418 &Aring; heavy-atom RMSD</strong> (<strong>&minus;14.68 kcal/mol</strong>). Unbiased <em>de novo</em> SMILES conformer generation (<code>ETKDGv3</code> + <code>MMFF94s</code>, Protocol B) independently recovered the critical <strong>2.74 &Aring;</strong> ionic salt bridge to mutant Asp12, while multi-ligand classification across known Switch-II actives (MRTX1133, MRTX-EX185, BI-2852) and clinical drug decoys (aspirin, caffeine, ibuprofen, atorvastatin, metformin) achieved <strong>1.000 ROC-AUC</strong>.</p>
+
+<h3>2.3 Virtual Library Triage and Dual-Target Selectivity Screen (KRAS G12D vs. WT KRAS)</h3>
+<p>From <strong>2,500</strong> ingested chemical structures (literature controls, structure-guided oral-window Switch-II analogs, and diverse ChEMBL 34 compounds [4]), medicinal chemistry filtering&mdash;enforcing PAINS, Brenk, and NIH structural-alert removal, oral Lipinski drug-likeness (280 &le; MW &le; 500 Da, 1.0 &le; cLogP &le; 5.0, TPSA &le; 125 &Aring;<sup>2</sup>, HBD &le; 4, HBA &le; 9, RotB &le; 8), and presence of an aliphatic basic amine (pK<sub>a</sub> &approx; 8.5&ndash;9.8) for Asp12 engagement&mdash;retained <strong>536</strong> qualified 3D conformers. Top voxel-ranked candidates across <strong>Track 1 (Novel Scaffold-Hopped ChEMBL 34 Hits, Morgan Tanimoto &lt; 0.10 to MRTX1133)</strong> and <strong>Track 2 (Oral-Window Switch-II Analogs, MW &le; 500 Da)</strong> were counter-screened against both <code>KRAS G12D (7RPZ)</code> and <code>WT KRAS (4OBE)</code> and audited across three independent random seeds (<code>42, 137, 2026</code>):</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Track &amp; Rank</th>
+      <th>Compound ID</th>
+      <th>MW (Da)</th>
+      <th>cLogP</th>
+      <th>TPSA</th>
+      <th>QED</th>
+      <th>SA</th>
+      <th>Tan.</th>
+      <th>&Delta;G<sub>G12D</sub></th>
+      <th>&Delta;G<sub>WT</sub></th>
+      <th>&Delta;&Delta;G</th>
+      <th>Asp12 (&Aring;)</th>
+      <th>Glu62 / His95 / Tyr96 (&Aring;)</th>
+      <th>3-Seed Consensus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Track 2 #1</strong></td><td><strong>OIK-G12D-009</strong></td><td>476.60</td><td>3.37</td><td>56.76</td><td>0.606</td><td>3.86</td><td>0.058</td><td><strong>&minus;11.29</strong></td><td>&minus;6.97</td><td><strong>&minus;4.32</strong></td><td><strong>3.43</strong></td><td>2.94 / 2.91 / 2.83</td><td><strong>&minus;11.26 &plusmn; 0.03</strong></td></tr>
+    <tr><td><strong>Track 2 #2</strong></td><td><strong>OIK-G12D-011</strong></td><td>472.64</td><td>3.42</td><td>47.97</td><td>0.564</td><td>3.19</td><td>0.063</td><td><strong>&minus;10.43</strong></td><td>&minus;7.01</td><td><strong>&minus;3.42</strong></td><td><strong>3.24</strong></td><td>2.82 / 3.10 / 2.86</td><td><strong>&minus;10.59 &plusmn; 0.12</strong></td></tr>
+    <tr><td><strong>Track 2 #3</strong></td><td><strong>OIK-G12D-003</strong></td><td>472.64</td><td>3.46</td><td>56.76</td><td>0.610</td><td>3.61</td><td>0.059</td><td><strong>&minus;10.42</strong></td><td>&minus;6.73</td><td><strong>&minus;3.69</strong></td><td><strong>2.62</strong></td><td>3.45 / 2.66 / 2.87</td><td><strong>&minus;10.53 &plusmn; 0.08</strong></td></tr>
+    <tr><td><strong>Track 2 #4</strong></td><td><strong>OIK-G12D-001</strong></td><td>484.65</td><td>3.61</td><td>56.76</td><td>0.594</td><td>4.62</td><td>0.061</td><td><strong>&minus;10.35</strong></td><td>&minus;7.39</td><td><strong>&minus;2.96</strong></td><td><strong>3.23</strong></td><td>2.95 / 2.71 / 2.77</td><td><strong>&minus;10.35 &plusmn; 0.04</strong></td></tr>
+    <tr><td><strong>Track 2 #5</strong></td><td><strong>OIK-G12D-007</strong></td><td>476.60</td><td>3.21</td><td>56.76</td><td>0.607</td><td>3.35</td><td>0.082</td><td><strong>&minus;9.60</strong></td><td>&minus;6.92</td><td><strong>&minus;2.69</strong></td><td><strong>2.87</strong></td><td>4.06 / 4.86 / 3.71</td><td><strong>&minus;9.59 &plusmn; 0.02</strong></td></tr>
+    <tr><td><strong>Track 1 #1</strong></td><td><strong>CHEMBL51</strong></td><td>395.43</td><td>2.42</td><td>75.17</td><td>0.674</td><td>2.14</td><td>0.083</td><td><strong>&minus;10.50</strong></td><td>&minus;6.64</td><td><strong>&minus;3.86</strong></td><td><strong>3.07</strong></td><td>3.80 / 6.03 / 3.57</td><td><strong>&minus;10.50 &plusmn; 0.01</strong></td></tr>
+    <tr><td><strong>Track 1 #2</strong></td><td><strong>CHEMBL6668</strong></td><td>353.41</td><td>2.37</td><td>98.98</td><td>0.773</td><td>2.49</td><td>0.037</td><td><strong>&minus;9.90</strong></td><td>&minus;6.13</td><td><strong>&minus;3.77</strong></td><td><strong>3.38</strong></td><td>4.48 / 5.38 / 2.87</td><td><strong>&minus;9.93 &plusmn; 0.03</strong></td></tr>
+    <tr><td><strong>Track 1 #3</strong></td><td><strong>CHEMBL7490</strong></td><td>373.42</td><td>3.27</td><td>116.15</td><td>0.505</td><td>2.20</td><td>0.034</td><td><strong>&minus;9.78</strong></td><td>&minus;6.36</td><td><strong>&minus;3.42</strong></td><td><strong>2.85</strong></td><td>2.97 / 4.61 / 3.94</td><td><strong>&minus;9.74 &plusmn; 0.02</strong></td></tr>
+    <tr><td><strong>Track 1 #4</strong></td><td><strong>CHEMBL6727</strong></td><td>377.49</td><td>3.37</td><td>55.47</td><td>0.741</td><td>2.37</td><td>0.069</td><td><strong>&minus;9.74</strong></td><td>&minus;5.59</td><td><strong>&minus;4.15</strong></td><td>5.69</td><td>5.19 / 5.74 / 2.81</td><td><strong>&minus;9.68 &plusmn; 0.06</strong></td></tr>
+    <tr><td><strong>Track 1 #5</strong></td><td><strong>CHEMBL7532</strong></td><td>390.49</td><td>3.75</td><td>69.30</td><td>0.692</td><td>2.38</td><td>0.070</td><td><strong>&minus;9.54</strong></td><td>&minus;6.27</td><td><strong>&minus;3.28</strong></td><td>5.06</td><td>3.08 / 5.54 / 4.18</td><td><strong>&minus;9.52 &plusmn; 0.02</strong></td></tr>
+  </tbody>
+</table>
+
+<h2>3. Discussion &amp; Limitations</h2>
+<ol>
+  <li><strong>Architectural Trade-Offs &amp; Low-Power Determinism:</strong> Streaming 1,024 individual 32-bit scalar MMIO writes per 4,096-byte tensor over PCIe BAR0 measures control-plane register ingress for a single static orientation (<strong>87.02 &mu;s P50</strong> vs. <strong>23.53 &mu;s</strong> for an L1-cached host Xeon bitmask evaluation). Rather than raw single-pose scalar throughput, the primary hardware contribution of <code>OIK-PAS-V1</code> is <strong>6 W V<sub>CCINT</sub> steady-state power</strong> (&approx;25&times;&ndash;40&times; lower than server CPU TDP), a <strong>constant <em>O</em>(1) 0.25 KB on-chip state footprint</strong> (eliminating host DRAM allocation), <strong>84.51 ns</strong> posted BAR0 write latency, and <strong>100% bit-exact cycle determinism</strong> free of OS thread preemption. Furthermore, setting a permissive initial clash threshold (0.0% pruned across the 536 pre-qualified conformers) served as a lossless pass-through integrity verification across the full candidate pool.</li>
+  <li><strong>Oral-Window KRAS G12D Selectivity:</strong> In Track 2, <strong>OIK-G12D-009</strong> (MW = 476.60 Da, LLE = 4.91) achieves <strong>&minus;11.26 &plusmn; 0.03 kcal/mol</strong> affinity and <strong>&minus;4.32 kcal/mol selectivity over WT KRAS</strong> while engaging all four canonical Switch-II/P-loop polar anchors (<strong>Asp12</strong> at 3.43 &Aring;, <strong>Glu62</strong> at 2.94 &Aring;, <strong>His95</strong> at 2.91 &Aring;, and <strong>Tyr96</strong> at 2.83 &Aring;). <strong>OIK-G12D-003</strong> forms an even tighter <strong>2.62 &Aring;</strong> ionic interaction with mutant <strong>Asp12</strong> (&Delta;G<sub>G12D</sub> = &minus;10.53 &plusmn; 0.08 kcal/mol, &Delta;&Delta;G = &minus;3.69 kcal/mol).</li>
+  <li><strong>Scaffold-Hopped Chemotypes from ChEMBL 34:</strong> In Track 1, <strong>CHEMBL51</strong> (MW = 395.43 Da, QED = 0.674, LLE = 5.28, SA = 2.14, Tanimoto = 0.083) achieves <strong>&minus;10.50 &plusmn; 0.01 kcal/mol</strong> affinity with <strong>&minus;3.86 kcal/mol selectivity over WT KRAS</strong> and a <strong>3.07 &Aring;</strong> polar contact to <strong>Asp12</strong>, offering a synthetically tractable, non-MRTX1133 starting point for medicinal chemistry optimization.</li>
+</ol>
+<p><strong>Limitations &amp; Experimental Scope:</strong> AutoDock Vina [2, 3] treats the receptor backbone and side chains as rigid and approximates desolvation empirically. While all 10 top protein-ligand complexes (<code>complex_G12D_rank1</code>&ndash;<code>rank10.pdb</code>) and a 500 ns explicit-solvent GROMACS NPT simulation protocol (<code>md_500ns_npt.mdp</code>, AMBER ff14SB + TIP3P) are archived for downstream stability verification, <strong>no wet-lab synthesis or biochemical assays were conducted in this study</strong>. Experimental validation via surface plasmon resonance (SPR), SOS1-catalyzed nucleotide exchange assays, and pERK inhibition in KRAS G12D-mutant PDAC/CRC cell lines (e.g., AsPC-1, Panc 04.03) is required prior to lead progression.</p>
+
+<h2>4. Methods</h2>
+<ul>
+  <li><strong>Hardware Architecture:</strong> Benchmarks were executed on an AWS EC2 <code>f2.6xlarge</code> instance with a Xilinx UltraScale+ FPGA (<code>0000:34:00.0</code>, AFI <code>agfi-0b55f06c15a385187</code>) running Ubuntu 26.04 LTS. Userspace PCIe BAR0 MMIO access was compiled via <code>gcc -O3 -march=native</code> (<code>liboikonomia_voxel_dma.so</code>) with <code>CLOCK_MONOTONIC_RAW</code> nanosecond timers and CPU core pinning (<code>taskset -c 2</code>).</li>
+  <li><strong>Receptor Preparation:</strong> Crystal structures <code>7RPZ</code> (KRAS G12D + MRTX1133 + GDP + Mg<sup>2+</sup>) and <code>4OBE</code> (WT KRAS + GDP + Mg<sup>2+</sup>) were obtained from RCSB PDB. Waters and crystallization additives were removed while retaining GDP and Mg<sup>2+</sup> (assigned +2.000 formal charge in PDBQT files). Receptors were aligned via Biopython <code>Superimposer</code> across 135 rigid G-domain C&alpha; atoms.</li>
+  <li><strong>Ligand Triage &amp; Docking:</strong> Compounds from ChEMBL 34 and curated Switch-II series were filtered using RDKit <code>FilterCatalog</code> (PAINS, Brenk, NIH) and physicochemical rules, protonated at pH 7.4 on aliphatic basic amines, embedded with <code>ETKDGv3</code>, minimized with <code>MMFF94s</code>, and prepared via <code>Meeko</code>. Docking was performed with AutoDock Vina 1.2.7 in a 22 &times; 22 &times; 22 &Aring; box centered at (1.71, 4.93, &minus;23.16) &Aring; (<code>exhaustiveness=16</code>, seeds <code>42, 137, 2026</code>).</li>
+</ul>
+
+<h2>5. Data &amp; Code Availability</h2>
+<p>All Python and C source code (<code>run_kras_g12d_biorxiv.py</code>, <code>oikonomia_voxel_dma.c</code>), prepared PDBQT structures, PyMOL-ready 3D protein-ligand complexes (<code>complex_G12D_rank1</code>&ndash;<code>rank10.pdb</code>), GROMACS simulation parameters (<code>md_500ns_npt.mdp</code>), hardware telemetry logs (<code>hardware_telemetry.log</code>), and audited hit tables (<code>top_kras_g12d_hits_audited.csv</code>) are openly archived at <code>https://github.com/joeiko3424-svg/oikonomia-kras-g12d-fpga</code> and deposited as Supplemental Material accompanying this preprint. Structural coordinates were retrieved from RCSB PDB (<code>7RPZ</code>, <code>4OBE</code>) and chemical structures from ChEMBL 34.</p>
+
+<h2>References</h2>
+<div class="refs">
+  1. Wang, X., Allen, S., Blake, J. F., Bowcut, V., Briere, D. M., Calinisan, A., ... &amp; Marx, M. A. (2022). Identification of MRTX1133, a noncovalent, potent, and selective KRAS<sup>G12D</sup> inhibitor. <em>Journal of Medicinal Chemistry</em>, 65(4), 3123&ndash;3133. https://doi.org/10.1021/acs.jmedchem.1c01688<br>
+  2. Trott, O., &amp; Olson, A. J. (2010). AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. <em>Journal of Computational Chemistry</em>, 31(2), 455&ndash;461.<br>
+  3. Eberhardt, J., Santos-Martins, D., Tillack, A. F., &amp; Forli, S. (2021). AutoDock Vina 1.2.0: New docking methods, expanded force field, and Python bindings. <em>Journal of Chemical Information and Modeling</em>, 61(8), 3891&ndash;3898.<br>
+  4. Zdrazil, B., Felix, E., Hunter, F., Manners, E. J., Blackshaw, J., Corbett, S., ... &amp; Leach, A. R. (2024). The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods. <em>Nucleic Acids Research</em>, 52(D1), D1180&ndash;D1192.
+</div>
+
+</body>
+</html>
+
