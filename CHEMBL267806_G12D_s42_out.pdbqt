@@ -1,0 +1,558 @@
+MODEL 1
+REMARK VINA RESULT:    -7.725      0.000      0.000
+REMARK INTER + INTRA:         -12.628
+REMARK INTER:                 -11.563
+REMARK INTRA:                  -1.065
+REMARK UNBOUND:                -1.065
+REMARK SMILES Cc1cc(NC(=O)c2cccs2)ccc1OCC(O)C[NH2+]C(C)(C)C
+REMARK SMILES IDX 17 1 16 2 15 3 2 4 3 5 4 6 14 7 13 8 1 9 5 10 6 11 7 12 8 14
+REMARK SMILES IDX 9 15 12 16 10 17 11 18 18 19 19 20 20 22 21 23 22 26 23 27
+REMARK SMILES IDX 24 28 25 29
+REMARK H PARENT 5 13 19 21 21 24 21 25
+ROOT
+ATOM      1  C   UNL     1       5.286   1.366 -22.123  1.00  0.00    +0.267 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  O   UNL     1       4.535   2.196 -23.011  1.00  0.00    -0.490 OA
+BRANCH   2   3
+ATOM      3  C   UNL     1       3.174   2.222 -22.847  1.00  0.00    +0.122 A 
+ATOM      4  C   UNL     1       2.561   3.474 -23.018  1.00  0.00    -0.007 A 
+ATOM      5  C   UNL     1       1.168   3.589 -22.867  1.00  0.00    +0.033 A 
+ATOM      6  C   UNL     1       0.377   2.478 -22.547  1.00  0.00    +0.042 A 
+ATOM      7  C   UNL     1       2.387   1.115 -22.526  1.00  0.00    +0.049 A 
+ATOM      8  C   UNL     1       1.000   1.244 -22.379  1.00  0.00    +0.030 A 
+ATOM      9  C   UNL     1       3.372   4.692 -23.365  1.00  0.00    +0.048 C 
+BRANCH   6  10
+ATOM     10  N   UNL     1      -1.008   2.690 -22.417  1.00  0.00    -0.321 N 
+ATOM     11  C   UNL     1      -1.997   2.545 -23.380  1.00  0.00    +0.265 C 
+ATOM     12  O   UNL     1      -1.784   2.196 -24.538  1.00  0.00    -0.268 OA
+ATOM     13  H   UNL     1      -1.340   2.987 -21.507  1.00  0.00    +0.170 HD
+BRANCH  11  14
+ATOM     14  C   UNL     1      -3.351   2.846 -22.914  1.00  0.00    +0.092 A 
+ATOM     15  C   UNL     1      -3.887   2.529 -21.677  1.00  0.00    +0.025 A 
+ATOM     16  S   UNL     1      -4.503   3.667 -23.886  1.00  0.00    -0.139 S 
+ATOM     17  C   UNL     1      -5.237   2.961 -21.533  1.00  0.00    +0.012 A 
+ATOM     18  C   UNL     1      -5.695   3.596 -22.664  1.00  0.00    +0.065 A 
+ENDBRANCH  11  14
+ENDBRANCH   6  10
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  19
+ATOM     19  C   UNL     1       5.330   2.098 -20.780  1.00  0.00    +0.206 C 
+BRANCH  19  20
+ATOM     20  O   UNL     1       5.721   1.197 -19.720  1.00  0.00    -0.384 OA
+ATOM     21  H   UNL     1       5.945   1.771 -18.953  1.00  0.00    +0.211 HD
+ENDBRANCH  19  20
+BRANCH  19  22
+ATOM     22  C   UNL     1       6.344   3.249 -20.782  1.00  0.00    +0.296 C 
+BRANCH  22  23
+ATOM     23  N   UNL     1       7.043   3.258 -22.121  1.00  0.00    -0.340 N 
+ATOM     24  H   UNL     1       7.856   2.621 -21.977  1.00  0.00    +0.346 HD
+ATOM     25  H   UNL     1       6.458   2.755 -22.801  1.00  0.00    +0.346 HD
+BRANCH  23  26
+ATOM     26  C   UNL     1       7.519   4.551 -22.732  1.00  0.00    +0.088 C 
+ATOM     27  C   UNL     1       7.588   4.426 -24.254  1.00  0.00    +0.078 C 
+ATOM     28  C   UNL     1       8.883   4.909 -22.135  1.00  0.00    +0.078 C 
+ATOM     29  C   UNL     1       6.487   5.619 -22.343  1.00  0.00    +0.078 C 
+ENDBRANCH  23  26
+ENDBRANCH  22  23
+ENDBRANCH  19  22
+ENDBRANCH   1  19
+TORSDOF 9
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.711      3.010      9.160
+REMARK INTER + INTRA:         -12.607
+REMARK INTER:                 -11.566
+REMARK INTRA:                  -1.041
+REMARK UNBOUND:                -1.065
+REMARK SMILES Cc1cc(NC(=O)c2cccs2)ccc1OCC(O)C[NH2+]C(C)(C)C
+REMARK SMILES IDX 17 1 16 2 15 3 2 4 3 5 4 6 14 7 13 8 1 9 5 10 6 11 7 12 8 14
+REMARK SMILES IDX 9 15 12 16 10 17 11 18 18 19 19 20 20 22 21 23 22 26 23 27
+REMARK SMILES IDX 24 28 25 29
+REMARK H PARENT 5 13 19 21 21 24 21 25
+ROOT
+ATOM      1  C   UNL     1      -2.092   3.496 -25.525  1.00  0.00    +0.267 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  O   UNL     1      -1.372   2.668 -24.609  1.00  0.00    -0.490 OA
+BRANCH   2   3
+ATOM      3  C   UNL     1      -0.117   3.079 -24.244  1.00  0.00    +0.122 A 
+ATOM      4  C   UNL     1       0.401   2.497 -23.075  1.00  0.00    -0.007 A 
+ATOM      5  C   UNL     1       1.684   2.863 -22.630  1.00  0.00    +0.033 A 
+ATOM      6  C   UNL     1       2.456   3.799 -23.328  1.00  0.00    +0.042 A 
+ATOM      7  C   UNL     1       0.652   4.013 -24.939  1.00  0.00    +0.049 A 
+ATOM      8  C   UNL     1       1.928   4.369 -24.484  1.00  0.00    +0.030 A 
+ATOM      9  C   UNL     1      -0.394   1.485 -22.296  1.00  0.00    +0.048 C 
+BRANCH   6  10
+ATOM     10  N   UNL     1       3.728   4.102 -22.807  1.00  0.00    -0.321 N 
+ATOM     11  C   UNL     1       4.964   3.621 -23.212  1.00  0.00    +0.265 C 
+ATOM     12  O   UNL     1       5.123   2.821 -24.130  1.00  0.00    -0.268 OA
+ATOM     13  H   UNL     1       3.759   4.756 -22.033  1.00  0.00    +0.170 HD
+BRANCH  11  14
+ATOM     14  C   UNL     1       6.101   4.142 -22.454  1.00  0.00    +0.092 A 
+ATOM     15  C   UNL     1       6.411   3.859 -21.134  1.00  0.00    +0.025 A 
+ATOM     16  S   UNL     1       7.251   5.220 -23.133  1.00  0.00    -0.139 S 
+ATOM     17  C   UNL     1       7.588   4.526 -20.688  1.00  0.00    +0.012 A 
+ATOM     18  C   UNL     1       8.144   5.301 -21.679  1.00  0.00    +0.065 A 
+ENDBRANCH  11  14
+ENDBRANCH   6  10
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  19
+ATOM     19  C   UNL     1      -3.069   4.322 -24.685  1.00  0.00    +0.206 C 
+BRANCH  19  20
+ATOM     20  O   UNL     1      -3.765   5.283 -25.509  1.00  0.00    -0.384 OA
+ATOM     21  H   UNL     1      -3.472   5.104 -26.431  1.00  0.00    +0.211 HD
+ENDBRANCH  19  20
+BRANCH  19  22
+ATOM     22  C   UNL     1      -4.140   3.449 -24.019  1.00  0.00    +0.296 C 
+BRANCH  22  23
+ATOM     23  N   UNL     1      -3.530   2.810 -22.793  1.00  0.00    -0.340 N 
+ATOM     24  H   UNL     1      -3.446   1.805 -23.058  1.00  0.00    +0.346 HD
+ATOM     25  H   UNL     1      -2.554   3.123 -22.710  1.00  0.00    +0.346 HD
+BRANCH  23  26
+ATOM     26  C   UNL     1      -4.206   2.921 -21.451  1.00  0.00    +0.088 C 
+ATOM     27  C   UNL     1      -3.642   4.108 -20.669  1.00  0.00    +0.078 C 
+ATOM     28  C   UNL     1      -4.018   1.606 -20.690  1.00  0.00    +0.078 C 
+ATOM     29  C   UNL     1      -5.698   3.147 -21.734  1.00  0.00    +0.078 C 
+ENDBRANCH  23  26
+ENDBRANCH  22  23
+ENDBRANCH  19  22
+ENDBRANCH   1  19
+TORSDOF 9
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -7.467      1.482      2.610
+REMARK INTER + INTRA:         -12.243
+REMARK INTER:                 -11.386
+REMARK INTRA:                  -0.857
+REMARK UNBOUND:                -1.065
+REMARK SMILES Cc1cc(NC(=O)c2cccs2)ccc1OCC(O)C[NH2+]C(C)(C)C
+REMARK SMILES IDX 17 1 16 2 15 3 2 4 3 5 4 6 14 7 13 8 1 9 5 10 6 11 7 12 8 14
+REMARK SMILES IDX 9 15 12 16 10 17 11 18 18 19 19 20 20 22 21 23 22 26 23 27
+REMARK SMILES IDX 24 28 25 29
+REMARK H PARENT 5 13 19 21 21 24 21 25
+ROOT
+ATOM      1  C   UNL     1       5.568   3.519 -22.400  1.00  0.00    +0.267 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  O   UNL     1       4.726   2.784 -23.290  1.00  0.00    -0.490 OA
+BRANCH   2   3
+ATOM      3  C   UNL     1       3.378   3.018 -23.217  1.00  0.00    +0.122 A 
+ATOM      4  C   UNL     1       2.594   1.943 -22.768  1.00  0.00    -0.007 A 
+ATOM      5  C   UNL     1       1.200   2.098 -22.664  1.00  0.00    +0.033 A 
+ATOM      6  C   UNL     1       0.576   3.306 -23.001  1.00  0.00    +0.042 A 
+ATOM      7  C   UNL     1       2.756   4.221 -23.555  1.00  0.00    +0.049 A 
+ATOM      8  C   UNL     1       1.367   4.362 -23.447  1.00  0.00    +0.030 A 
+ATOM      9  C   UNL     1       3.223   0.629 -22.393  1.00  0.00    +0.048 C 
+BRANCH   6  10
+ATOM     10  N   UNL     1      -0.823   3.369 -22.864  1.00  0.00    -0.321 N 
+ATOM     11  C   UNL     1      -1.797   3.016 -23.786  1.00  0.00    +0.265 C 
+ATOM     12  O   UNL     1      -1.556   2.580 -24.909  1.00  0.00    -0.268 OA
+ATOM     13  H   UNL     1      -1.180   3.715 -21.981  1.00  0.00    +0.170 HD
+BRANCH  11  14
+ATOM     14  C   UNL     1      -3.173   3.203 -23.324  1.00  0.00    +0.092 A 
+ATOM     15  C   UNL     1      -3.664   2.920 -22.061  1.00  0.00    +0.025 A 
+ATOM     16  S   UNL     1      -4.412   3.827 -24.335  1.00  0.00    -0.139 S 
+ATOM     17  C   UNL     1      -5.051   3.215 -21.929  1.00  0.00    +0.012 A 
+ATOM     18  C   UNL     1      -5.582   3.716 -23.095  1.00  0.00    +0.065 A 
+ENDBRANCH  11  14
+ENDBRANCH   6  10
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  19
+ATOM     19  C   UNL     1       6.884   3.753 -23.144  1.00  0.00    +0.206 C 
+BRANCH  19  20
+ATOM     20  O   UNL     1       6.843   3.149 -24.457  1.00  0.00    -0.384 OA
+ATOM     21  H   UNL     1       6.207   2.401 -24.385  1.00  0.00    +0.211 HD
+ENDBRANCH  19  20
+BRANCH  19  22
+ATOM     22  C   UNL     1       7.175   5.244 -23.350  1.00  0.00    +0.296 C 
+BRANCH  22  23
+ATOM     23  N   UNL     1       6.080   6.035 -22.673  1.00  0.00    -0.340 N 
+ATOM     24  H   UNL     1       5.572   6.478 -23.468  1.00  0.00    +0.346 HD
+ATOM     25  H   UNL     1       5.394   5.377 -22.281  1.00  0.00    +0.346 HD
+BRANCH  23  26
+ATOM     26  C   UNL     1       6.413   7.082 -21.641  1.00  0.00    +0.088 C 
+ATOM     27  C   UNL     1       7.047   6.433 -20.411  1.00  0.00    +0.078 C 
+ATOM     28  C   UNL     1       5.136   7.845 -21.279  1.00  0.00    +0.078 C 
+ATOM     29  C   UNL     1       7.417   8.037 -22.302  1.00  0.00    +0.078 C 
+ENDBRANCH  23  26
+ENDBRANCH  22  23
+ENDBRANCH  19  22
+ENDBRANCH   1  19
+TORSDOF 9
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.424      1.607      2.587
+REMARK INTER + INTRA:         -12.178
+REMARK INTER:                 -11.562
+REMARK INTRA:                  -0.616
+REMARK UNBOUND:                -1.065
+REMARK SMILES Cc1cc(NC(=O)c2cccs2)ccc1OCC(O)C[NH2+]C(C)(C)C
+REMARK SMILES IDX 17 1 16 2 15 3 2 4 3 5 4 6 14 7 13 8 1 9 5 10 6 11 7 12 8 14
+REMARK SMILES IDX 9 15 12 16 10 17 11 18 18 19 19 20 20 22 21 23 22 26 23 27
+REMARK SMILES IDX 24 28 25 29
+REMARK H PARENT 5 13 19 21 21 24 21 25
+ROOT
+ATOM      1  C   UNL     1       5.580   3.900 -23.247  1.00  0.00    +0.267 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  O   UNL     1       4.710   2.773 -23.365  1.00  0.00    -0.490 OA
+BRANCH   2   3
+ATOM      3  C   UNL     1       3.363   3.006 -23.257  1.00  0.00    +0.122 A 
+ATOM      4  C   UNL     1       2.594   1.932 -22.777  1.00  0.00    -0.007 A 
+ATOM      5  C   UNL     1       1.204   2.086 -22.636  1.00  0.00    +0.033 A 
+ATOM      6  C   UNL     1       0.568   3.289 -22.966  1.00  0.00    +0.042 A 
+ATOM      7  C   UNL     1       2.730   4.204 -23.588  1.00  0.00    +0.049 A 
+ATOM      8  C   UNL     1       1.344   4.343 -23.443  1.00  0.00    +0.030 A 
+ATOM      9  C   UNL     1       3.237   0.624 -22.408  1.00  0.00    +0.048 C 
+BRANCH   6  10
+ATOM     10  N   UNL     1      -0.828   3.350 -22.790  1.00  0.00    -0.321 N 
+ATOM     11  C   UNL     1      -1.825   2.993 -23.685  1.00  0.00    +0.265 C 
+ATOM     12  O   UNL     1      -1.615   2.554 -24.812  1.00  0.00    -0.268 OA
+ATOM     13  H   UNL     1      -1.160   3.698 -21.899  1.00  0.00    +0.170 HD
+BRANCH  11  14
+ATOM     14  C   UNL     1      -3.188   3.179 -23.186  1.00  0.00    +0.092 A 
+ATOM     15  C   UNL     1      -4.266   3.680 -23.898  1.00  0.00    +0.025 A 
+ATOM     16  S   UNL     1      -3.648   2.783 -21.580  1.00  0.00    -0.139 S 
+ATOM     17  C   UNL     1      -5.461   3.735 -23.124  1.00  0.00    +0.012 A 
+ATOM     18  C   UNL     1      -5.263   3.276 -21.842  1.00  0.00    +0.065 A 
+ENDBRANCH  11  14
+ENDBRANCH   6  10
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  19
+ATOM     19  C   UNL     1       6.772   3.438 -22.406  1.00  0.00    +0.206 C 
+BRANCH  19  20
+ATOM     20  O   UNL     1       7.374   2.256 -22.979  1.00  0.00    -0.384 OA
+ATOM     21  H   UNL     1       8.004   1.923 -22.300  1.00  0.00    +0.211 HD
+ENDBRANCH  19  20
+BRANCH  19  22
+ATOM     22  C   UNL     1       7.873   4.503 -22.328  1.00  0.00    +0.296 C 
+BRANCH  22  23
+ATOM     23  N   UNL     1       8.269   4.667 -20.879  1.00  0.00    -0.340 N 
+ATOM     24  H   UNL     1       7.584   4.068 -20.370  1.00  0.00    +0.346 HD
+ATOM     25  H   UNL     1       9.168   4.191 -20.729  1.00  0.00    +0.346 HD
+BRANCH  23  26
+ATOM     26  C   UNL     1       8.315   6.032 -20.244  1.00  0.00    +0.088 C 
+ATOM     27  C   UNL     1       9.132   5.991 -18.953  1.00  0.00    +0.078 C 
+ATOM     28  C   UNL     1       6.882   6.508 -19.987  1.00  0.00    +0.078 C 
+ATOM     29  C   UNL     1       8.994   6.961 -21.260  1.00  0.00    +0.078 C 
+ENDBRANCH  23  26
+ENDBRANCH  22  23
+ENDBRANCH  19  22
+ENDBRANCH   1  19
+TORSDOF 9
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.414      1.815      2.662
+REMARK INTER + INTRA:         -12.163
+REMARK INTER:                 -11.498
+REMARK INTRA:                  -0.664
+REMARK UNBOUND:                -1.065
+REMARK SMILES Cc1cc(NC(=O)c2cccs2)ccc1OCC(O)C[NH2+]C(C)(C)C
+REMARK SMILES IDX 17 1 16 2 15 3 2 4 3 5 4 6 14 7 13 8 1 9 5 10 6 11 7 12 8 14
+REMARK SMILES IDX 9 15 12 16 10 17 11 18 18 19 19 20 20 22 21 23 22 26 23 27
+REMARK SMILES IDX 24 28 25 29
+REMARK H PARENT 5 13 19 21 21 24 21 25
+ROOT
+ATOM      1  C   UNL     1       5.500   3.982 -22.669  1.00  0.00    +0.267 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  O   UNL     1       4.669   3.078 -23.400  1.00  0.00    -0.490 OA
+BRANCH   2   3
+ATOM      3  C   UNL     1       3.314   3.264 -23.316  1.00  0.00    +0.122 A 
+ATOM      4  C   UNL     1       2.585   2.201 -22.756  1.00  0.00    -0.007 A 
+ATOM      5  C   UNL     1       1.188   2.309 -22.633  1.00  0.00    +0.033 A 
+ATOM      6  C   UNL     1       0.507   3.456 -23.060  1.00  0.00    +0.042 A 
+ATOM      7  C   UNL     1       2.635   4.405 -23.744  1.00  0.00    +0.049 A 
+ATOM      8  C   UNL     1       1.244   4.499 -23.616  1.00  0.00    +0.030 A 
+ATOM      9  C   UNL     1       3.277   0.953 -22.281  1.00  0.00    +0.048 C 
+BRANCH   6  10
+ATOM     10  N   UNL     1      -0.891   3.473 -22.896  1.00  0.00    -0.321 N 
+ATOM     11  C   UNL     1      -1.868   3.028 -23.774  1.00  0.00    +0.265 C 
+ATOM     12  O   UNL     1      -1.632   2.534 -24.873  1.00  0.00    -0.268 OA
+ATOM     13  H   UNL     1      -1.242   3.858 -22.027  1.00  0.00    +0.170 HD
+BRANCH  11  14
+ATOM     14  C   UNL     1      -3.240   3.191 -23.293  1.00  0.00    +0.092 A 
+ATOM     15  C   UNL     1      -4.322   3.649 -24.027  1.00  0.00    +0.025 A 
+ATOM     16  S   UNL     1      -3.709   2.816 -21.685  1.00  0.00    -0.139 S 
+ATOM     17  C   UNL     1      -5.526   3.691 -23.267  1.00  0.00    +0.012 A 
+ATOM     18  C   UNL     1      -5.332   3.264 -21.975  1.00  0.00    +0.065 A 
+ENDBRANCH  11  14
+ENDBRANCH   6  10
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  19
+ATOM     19  C   UNL     1       6.825   3.255 -22.432  1.00  0.00    +0.206 C 
+BRANCH  19  20
+ATOM     20  O   UNL     1       6.662   1.829 -22.595  1.00  0.00    -0.384 OA
+ATOM     21  H   UNL     1       5.931   1.574 -21.988  1.00  0.00    +0.211 HD
+ENDBRANCH  19  20
+BRANCH  19  22
+ATOM     22  C   UNL     1       7.910   3.694 -23.423  1.00  0.00    +0.296 C 
+BRANCH  22  23
+ATOM     23  N   UNL     1       8.444   2.460 -24.114  1.00  0.00    -0.340 N 
+ATOM     24  H   UNL     1       8.624   1.799 -23.328  1.00  0.00    +0.346 HD
+ATOM     25  H   UNL     1       7.675   2.017 -24.633  1.00  0.00    +0.346 HD
+BRANCH  23  26
+ATOM     26  C   UNL     1       9.662   2.538 -24.996  1.00  0.00    +0.088 C 
+ATOM     27  C   UNL     1      10.228   1.140 -25.246  1.00  0.00    +0.078 C 
+ATOM     28  C   UNL     1      10.696   3.453 -24.335  1.00  0.00    +0.078 C 
+ATOM     29  C   UNL     1       9.198   3.156 -26.323  1.00  0.00    +0.078 C 
+ENDBRANCH  23  26
+ENDBRANCH  22  23
+ENDBRANCH  19  22
+ENDBRANCH   1  19
+TORSDOF 9
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.382      1.619      2.120
+REMARK INTER + INTRA:         -12.116
+REMARK INTER:                 -11.154
+REMARK INTRA:                  -0.962
+REMARK UNBOUND:                -1.065
+REMARK SMILES Cc1cc(NC(=O)c2cccs2)ccc1OCC(O)C[NH2+]C(C)(C)C
+REMARK SMILES IDX 17 1 16 2 15 3 2 4 3 5 4 6 14 7 13 8 1 9 5 10 6 11 7 12 8 14
+REMARK SMILES IDX 9 15 12 16 10 17 11 18 18 19 19 20 20 22 21 23 22 26 23 27
+REMARK SMILES IDX 24 28 25 29
+REMARK H PARENT 5 13 19 21 21 24 21 25
+ROOT
+ATOM      1  C   UNL     1       5.673   2.671 -22.644  1.00  0.00    +0.267 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  O   UNL     1       4.938   3.660 -23.367  1.00  0.00    -0.490 OA
+BRANCH   2   3
+ATOM      3  C   UNL     1       3.573   3.537 -23.390  1.00  0.00    +0.122 A 
+ATOM      4  C   UNL     1       2.849   4.702 -23.088  1.00  0.00    -0.007 A 
+ATOM      5  C   UNL     1       1.443   4.663 -23.090  1.00  0.00    +0.033 A 
+ATOM      6  C   UNL     1       0.749   3.484 -23.385  1.00  0.00    +0.042 A 
+ATOM      7  C   UNL     1       2.881   2.361 -23.682  1.00  0.00    +0.049 A 
+ATOM      8  C   UNL     1       1.481   2.336 -23.680  1.00  0.00    +0.030 A 
+ATOM      9  C   UNL     1       3.555   5.992 -22.769  1.00  0.00    +0.048 C 
+BRANCH   6  10
+ATOM     10  N   UNL     1      -0.658   3.541 -23.362  1.00  0.00    -0.321 N 
+ATOM     11  C   UNL     1      -1.541   3.454 -24.428  1.00  0.00    +0.265 C 
+ATOM     12  O   UNL     1      -1.197   3.309 -25.598  1.00  0.00    -0.268 OA
+ATOM     13  H   UNL     1      -1.094   3.662 -22.456  1.00  0.00    +0.170 HD
+BRANCH  11  14
+ATOM     14  C   UNL     1      -2.954   3.550 -24.059  1.00  0.00    +0.092 A 
+ATOM     15  C   UNL     1      -3.986   4.008 -24.860  1.00  0.00    +0.025 A 
+ATOM     16  S   UNL     1      -3.541   3.087 -22.514  1.00  0.00    -0.139 S 
+ATOM     17  C   UNL     1      -5.251   3.976 -24.205  1.00  0.00    +0.012 A 
+ATOM     18  C   UNL     1      -5.149   3.495 -22.920  1.00  0.00    +0.065 A 
+ENDBRANCH  11  14
+ENDBRANCH   6  10
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  19
+ATOM     19  C   UNL     1       5.767   3.171 -21.201  1.00  0.00    +0.206 C 
+BRANCH  19  20
+ATOM     20  O   UNL     1       5.936   2.065 -20.287  1.00  0.00    -0.384 OA
+ATOM     21  H   UNL     1       5.685   1.260 -20.794  1.00  0.00    +0.211 HD
+ENDBRANCH  19  20
+BRANCH  19  22
+ATOM     22  C   UNL     1       6.963   4.107 -20.991  1.00  0.00    +0.296 C 
+BRANCH  22  23
+ATOM     23  N   UNL     1       6.436   5.452 -20.547  1.00  0.00    -0.340 N 
+ATOM     24  H   UNL     1       5.446   5.446 -20.874  1.00  0.00    +0.346 HD
+ATOM     25  H   UNL     1       6.353   5.450 -19.522  1.00  0.00    +0.346 HD
+BRANCH  23  26
+ATOM     26  C   UNL     1       7.106   6.726 -20.991  1.00  0.00    +0.088 C 
+ATOM     27  C   UNL     1       6.151   7.910 -20.840  1.00  0.00    +0.078 C 
+ATOM     28  C   UNL     1       7.574   6.562 -22.439  1.00  0.00    +0.078 C 
+ATOM     29  C   UNL     1       8.322   6.919 -20.073  1.00  0.00    +0.078 C 
+ENDBRANCH  23  26
+ENDBRANCH  22  23
+ENDBRANCH  19  22
+ENDBRANCH   1  19
+TORSDOF 9
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.360      3.201      9.436
+REMARK INTER + INTRA:         -12.083
+REMARK INTER:                 -11.391
+REMARK INTRA:                  -0.691
+REMARK UNBOUND:                -1.065
+REMARK SMILES Cc1cc(NC(=O)c2cccs2)ccc1OCC(O)C[NH2+]C(C)(C)C
+REMARK SMILES IDX 17 1 16 2 15 3 2 4 3 5 4 6 14 7 13 8 1 9 5 10 6 11 7 12 8 14
+REMARK SMILES IDX 9 15 12 16 10 17 11 18 18 19 19 20 20 22 21 23 22 26 23 27
+REMARK SMILES IDX 24 28 25 29
+REMARK H PARENT 5 13 19 21 21 24 21 25
+ROOT
+ATOM      1  C   UNL     1      -0.183   2.704 -23.529  1.00  0.00    +0.267 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  O   UNL     1       0.965   2.591 -24.371  1.00  0.00    -0.490 OA
+BRANCH   2   3
+ATOM      3  C   UNL     1       2.132   3.152 -23.920  1.00  0.00    +0.122 A 
+ATOM      4  C   UNL     1       3.266   2.324 -23.969  1.00  0.00    -0.007 A 
+ATOM      5  C   UNL     1       4.505   2.821 -23.525  1.00  0.00    +0.033 A 
+ATOM      6  C   UNL     1       4.630   4.125 -23.032  1.00  0.00    +0.042 A 
+ATOM      7  C   UNL     1       2.257   4.451 -23.427  1.00  0.00    +0.049 A 
+ATOM      8  C   UNL     1       3.496   4.932 -22.988  1.00  0.00    +0.030 A 
+ATOM      9  C   UNL     1       3.177   0.917 -24.495  1.00  0.00    +0.048 C 
+BRANCH   6  10
+ATOM     10  N   UNL     1       5.910   4.535 -22.612  1.00  0.00    -0.321 N 
+ATOM     11  C   UNL     1       6.567   4.230 -21.429  1.00  0.00    +0.265 C 
+ATOM     12  O   UNL     1       6.095   3.526 -20.540  1.00  0.00    -0.268 OA
+ATOM     13  H   UNL     1       6.430   5.130 -23.246  1.00  0.00    +0.170 HD
+BRANCH  11  14
+ATOM     14  C   UNL     1       7.900   4.820 -21.301  1.00  0.00    +0.092 A 
+ATOM     15  C   UNL     1       8.591   5.050 -20.123  1.00  0.00    +0.025 A 
+ATOM     16  S   UNL     1       8.822   5.327 -22.658  1.00  0.00    -0.139 S 
+ATOM     17  C   UNL     1       9.870   5.639 -20.339  1.00  0.00    +0.012 A 
+ATOM     18  C   UNL     1      10.121   5.843 -21.675  1.00  0.00    +0.065 A 
+ENDBRANCH  11  14
+ENDBRANCH   6  10
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  19
+ATOM     19  C   UNL     1      -1.252   3.428 -24.352  1.00  0.00    +0.206 C 
+BRANCH  19  20
+ATOM     20  O   UNL     1      -1.045   3.208 -25.765  1.00  0.00    -0.384 OA
+ATOM     21  H   UNL     1      -1.727   2.553 -26.035  1.00  0.00    +0.211 HD
+ENDBRANCH  19  20
+BRANCH  19  22
+ATOM     22  C   UNL     1      -2.666   2.930 -24.028  1.00  0.00    +0.296 C 
+BRANCH  22  23
+ATOM     23  N   UNL     1      -2.693   2.496 -22.581  1.00  0.00    -0.340 N 
+ATOM     24  H   UNL     1      -2.776   1.459 -22.638  1.00  0.00    +0.346 HD
+ATOM     25  H   UNL     1      -1.759   2.644 -22.177  1.00  0.00    +0.346 HD
+BRANCH  23  26
+ATOM     26  C   UNL     1      -3.736   3.034 -21.636  1.00  0.00    +0.088 C 
+ATOM     27  C   UNL     1      -4.223   1.929 -20.697  1.00  0.00    +0.078 C 
+ATOM     28  C   UNL     1      -4.889   3.624 -22.454  1.00  0.00    +0.078 C 
+ATOM     29  C   UNL     1      -3.056   4.144 -20.825  1.00  0.00    +0.078 C 
+ENDBRANCH  23  26
+ENDBRANCH  22  23
+ENDBRANCH  19  22
+ENDBRANCH   1  19
+TORSDOF 9
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.049      3.206      8.935
+REMARK INTER + INTRA:         -11.617
+REMARK INTER:                 -10.563
+REMARK INTRA:                  -1.054
+REMARK UNBOUND:                -1.065
+REMARK SMILES Cc1cc(NC(=O)c2cccs2)ccc1OCC(O)C[NH2+]C(C)(C)C
+REMARK SMILES IDX 17 1 16 2 15 3 2 4 3 5 4 6 14 7 13 8 1 9 5 10 6 11 7 12 8 14
+REMARK SMILES IDX 9 15 12 16 10 17 11 18 18 19 19 20 20 22 21 23 22 26 23 27
+REMARK SMILES IDX 24 28 25 29
+REMARK H PARENT 5 13 19 21 21 24 21 25
+ROOT
+ATOM      1  C   UNL     1      -1.217   2.216 -21.481  1.00  0.00    +0.267 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  O   UNL     1      -0.705   2.572 -22.767  1.00  0.00    -0.490 OA
+BRANCH   2   3
+ATOM      3  C   UNL     1       0.651   2.734 -22.879  1.00  0.00    +0.122 A 
+ATOM      4  C   UNL     1       1.086   4.025 -23.219  1.00  0.00    -0.007 A 
+ATOM      5  C   UNL     1       2.463   4.279 -23.355  1.00  0.00    +0.033 A 
+ATOM      6  C   UNL     1       3.411   3.266 -23.160  1.00  0.00    +0.042 A 
+ATOM      7  C   UNL     1       1.596   1.725 -22.687  1.00  0.00    +0.049 A 
+ATOM      8  C   UNL     1       2.964   1.991 -22.826  1.00  0.00    +0.030 A 
+ATOM      9  C   UNL     1       0.102   5.143 -23.435  1.00  0.00    +0.048 C 
+BRANCH   6  10
+ATOM     10  N   UNL     1       4.766   3.614 -23.318  1.00  0.00    -0.321 N 
+ATOM     11  C   UNL     1       5.778   3.591 -22.370  1.00  0.00    +0.265 C 
+ATOM     12  O   UNL     1       5.619   3.247 -21.201  1.00  0.00    -0.268 OA
+ATOM     13  H   UNL     1       5.053   3.924 -24.239  1.00  0.00    +0.170 HD
+BRANCH  11  14
+ATOM     14  C   UNL     1       7.088   4.017 -22.864  1.00  0.00    +0.092 A 
+ATOM     15  C   UNL     1       7.906   3.319 -23.736  1.00  0.00    +0.025 A 
+ATOM     16  S   UNL     1       7.811   5.505 -22.406  1.00  0.00    -0.139 S 
+ATOM     17  C   UNL     1       9.121   4.007 -24.023  1.00  0.00    +0.012 A 
+ATOM     18  C   UNL     1       9.196   5.211 -23.362  1.00  0.00    +0.065 A 
+ENDBRANCH  11  14
+ENDBRANCH   6  10
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  19
+ATOM     19  C   UNL     1      -2.700   2.595 -21.487  1.00  0.00    +0.206 C 
+BRANCH  19  20
+ATOM     20  O   UNL     1      -3.070   3.231 -20.244  1.00  0.00    -0.384 OA
+ATOM     21  H   UNL     1      -4.049   3.318 -20.271  1.00  0.00    +0.211 HD
+ENDBRANCH  19  20
+BRANCH  19  22
+ATOM     22  C   UNL     1      -3.040   3.583 -22.610  1.00  0.00    +0.296 C 
+BRANCH  22  23
+ATOM     23  N   UNL     1      -3.319   2.791 -23.866  1.00  0.00    -0.340 N 
+ATOM     24  H   UNL     1      -2.566   2.070 -23.872  1.00  0.00    +0.346 HD
+ATOM     25  H   UNL     1      -4.178   2.244 -23.725  1.00  0.00    +0.346 HD
+BRANCH  23  26
+ATOM     26  C   UNL     1      -3.376   3.472 -25.208  1.00  0.00    +0.088 C 
+ATOM     27  C   UNL     1      -4.417   2.799 -26.103  1.00  0.00    +0.078 C 
+ATOM     28  C   UNL     1      -1.982   3.436 -25.843  1.00  0.00    +0.078 C 
+ATOM     29  C   UNL     1      -3.784   4.927 -24.939  1.00  0.00    +0.078 C 
+ENDBRANCH  23  26
+ENDBRANCH  22  23
+ENDBRANCH  19  22
+ENDBRANCH   1  19
+TORSDOF 9
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.620      3.623      9.286
+REMARK INTER + INTRA:         -10.975
+REMARK INTER:                 -10.170
+REMARK INTRA:                  -0.805
+REMARK UNBOUND:                -1.065
+REMARK SMILES Cc1cc(NC(=O)c2cccs2)ccc1OCC(O)C[NH2+]C(C)(C)C
+REMARK SMILES IDX 17 1 16 2 15 3 2 4 3 5 4 6 14 7 13 8 1 9 5 10 6 11 7 12 8 14
+REMARK SMILES IDX 9 15 12 16 10 17 11 18 18 19 19 20 20 22 21 23 22 26 23 27
+REMARK SMILES IDX 24 28 25 29
+REMARK H PARENT 5 13 19 21 21 24 21 25
+ROOT
+ATOM      1  C   UNL     1       1.274   2.113 -22.795  1.00  0.00    +0.267 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  O   UNL     1       2.527   1.427 -22.769  1.00  0.00    -0.490 OA
+BRANCH   2   3
+ATOM      3  C   UNL     1       3.647   2.176 -22.517  1.00  0.00    +0.122 A 
+ATOM      4  C   UNL     1       4.496   1.684 -21.511  1.00  0.00    -0.007 A 
+ATOM      5  C   UNL     1       5.669   2.391 -21.189  1.00  0.00    +0.033 A 
+ATOM      6  C   UNL     1       6.007   3.578 -21.850  1.00  0.00    +0.042 A 
+ATOM      7  C   UNL     1       3.983   3.359 -23.174  1.00  0.00    +0.049 A 
+ATOM      8  C   UNL     1       5.154   4.054 -22.843  1.00  0.00    +0.030 A 
+ATOM      9  C   UNL     1       4.173   0.411 -20.778  1.00  0.00    +0.048 C 
+BRANCH   6  10
+ATOM     10  N   UNL     1       7.200   4.216 -21.460  1.00  0.00    -0.321 N 
+ATOM     11  C   UNL     1       7.368   5.245 -20.546  1.00  0.00    +0.265 C 
+ATOM     12  O   UNL     1       6.450   5.769 -19.922  1.00  0.00    -0.268 OA
+ATOM     13  H   UNL     1       8.054   3.890 -21.896  1.00  0.00    +0.170 HD
+BRANCH  11  14
+ATOM     14  C   UNL     1       8.753   5.683 -20.368  1.00  0.00    +0.092 A 
+ATOM     15  C   UNL     1       9.702   5.101 -19.544  1.00  0.00    +0.025 A 
+ATOM     16  S   UNL     1       9.410   7.036 -21.195  1.00  0.00    -0.139 S 
+ATOM     17  C   UNL     1      10.961   5.766 -19.595  1.00  0.00    +0.012 A 
+ATOM     18  C   UNL     1      10.939   6.838 -20.457  1.00  0.00    +0.065 A 
+ENDBRANCH  11  14
+ENDBRANCH   6  10
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  19
+ATOM     19  C   UNL     1       0.330   1.321 -21.888  1.00  0.00    +0.206 C 
+BRANCH  19  20
+ATOM     20  O   UNL     1       0.770   1.383 -20.513  1.00  0.00    -0.384 OA
+ATOM     21  H   UNL     1       1.584   1.935 -20.520  1.00  0.00    +0.211 HD
+ENDBRANCH  19  20
+BRANCH  19  22
+ATOM     22  C   UNL     1      -1.101   1.872 -21.921  1.00  0.00    +0.296 C 
+BRANCH  22  23
+ATOM     23  N   UNL     1      -1.443   2.210 -23.353  1.00  0.00    -0.340 N 
+ATOM     24  H   UNL     1      -0.515   2.220 -23.829  1.00  0.00    +0.346 HD
+ATOM     25  H   UNL     1      -1.923   1.405 -23.775  1.00  0.00    +0.346 HD
+BRANCH  23  26
+ATOM     26  C   UNL     1      -2.195   3.471 -23.688  1.00  0.00    +0.088 C 
+ATOM     27  C   UNL     1      -2.326   3.627 -25.203  1.00  0.00    +0.078 C 
+ATOM     28  C   UNL     1      -1.467   4.664 -23.061  1.00  0.00    +0.078 C 
+ATOM     29  C   UNL     1      -3.587   3.326 -23.058  1.00  0.00    +0.078 C 
+ENDBRANCH  23  26
+ENDBRANCH  22  23
+ENDBRANCH  19  22
+ENDBRANCH   1  19
+TORSDOF 9
+ENDMDL

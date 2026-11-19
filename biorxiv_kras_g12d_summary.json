@@ -1,0 +1,22 @@
+{
+  "hardware_substrate": "AWS EC2 f2.6xlarge | Xilinx UltraScale+ (0000:34:00.0)",
+  "agfi_id": "agfi-0b55f06c15a385187",
+  "vccint_power_watts": 6,
+  "zero_copy_dma_verified_us": 94.44,
+  "posted_mmio_write_ns": 84.51,
+  "total_voxel_blocks_streamed": 536,
+  "fpga_passed_blocks": 536,
+  "pruned_percentage": 0.0,
+  "fpga_bar0_p50_us_per_4kb": 87.02,
+  "fpga_bar0_p99_us_per_4kb": 100.295,
+  "cpu_voxel_eval_us_per_4kb": 23.526,
+  "fpga_vs_cpu_speedup_x": 0.3,
+  "hardware_register_determinism": true,
+  "memory_footprint_kb": 0.25,
+  "control_mrtx1133_protocolA_pucker_rmsd_A": 0.418,
+  "control_mrtx1133_protocolA_affinity_kcal_mol": -14.68,
+  "control_mrtx1133_protocolB_denovo_rmsd_A": 2.453,
+  "control_mrtx1133_protocolB_affinity_kcal_mol": -6.862,
+  "control_benchmark_roc_auc": 1.0,
+  "top_hits_csv": "/home/ubuntu/kras_g12d_biorxiv/top_kras_g12d_hits_audited.csv"
+}

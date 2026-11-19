@@ -1,0 +1,11 @@
+﻿cff-version: 1.2.0
+message: "If you use this software or dataset, please cite the accompanying bioRxiv preprint."
+title: "Deterministic Sub-100 us Bare-Metal FPGA Spatial Voxel Screening and Dual-Target Structural Discovery of Orally Bioavailable Selective KRAS G12D Inhibitors"
+authors:
+  - family-names: "Iko"
+    given-names: "Joseph"
+    affiliation: "Oikonomia BioPharma / Oikonomia Hardware Architecture Lab"
+version: 1.0.0
+date-released: 2026-11-19
+license: MIT
+repository-code: "https://github.com/joeiko3424-svg/oikonomia-kras-g12d-fpga"

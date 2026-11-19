@@ -1,0 +1,102 @@
+=========================================================================
+ OIKONOMIA BIOPHARMA SUBSTRATE: KRAS G12D (7RPZ) AUDIT-PROOF PIPELINE
+=========================================================================
+[+] Detected crystallographic MRTX1133 ligand '6IC' (44 heavy atoms)
+[+] Aligned 4OBE (WT) onto 7RPZ (G12D) | Rigid G-Domain CA RMSD: 0.650 A (135 residues)
+[+] Switch-II + Asp12 Pocket Centroid: (1.71, 4.93, -23.16) A
+[RDKit] WARNING:[00:46:05] Warning: molecule is tagged as 2D, but at least one Z coordinate is not zero. Marking the mol as 3D.
+[RDKit] WARNING:[00:46:05] WARNING: More than one matching pattern found - picking one
+[RDKit] WARNING:
+[+] CONTROL MRTX1133 Protocol A (Bound Pucker): -14.68 kcal/mol | RMSD: 0.418 A
+[+] CONTROL MRTX1133 Protocol B (De Novo SMILES): -6.862 kcal/mol | RMSD: 2.453 A | Asp12: 2.74 A
+[+] Ingested 2500 unique chemical structures (Controls + Switch-II + ChEMBL 34)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+/home/ubuntu/kras_g12d_biorxiv/venv/lib/python3.14/site-packages/meeko/molsetup.py:1612: RuntimeWarning: RDKit molecule has multiple conformers. Considering only the first one.
+  warnings.warn(msg, RuntimeWarning)
+[+] Prepared & voxelized 536 drug-like 3D conformers across 24 vCPUs
+[+] FPGA BAR0 Stream (536 x 4KB): P50=87.02 us | Speedup vs CPU=0.3x | Pruned=0.0%
+
+=== AUDIT-PROOF HARDWARE & VALIDATION SUMMARY ===
+{
+  "hardware_substrate": "AWS EC2 f2.6xlarge | Xilinx UltraScale+ (0000:34:00.0)",
+  "agfi_id": "agfi-0b55f06c15a385187",
+  "vccint_power_watts": 6,
+  "zero_copy_dma_verified_us": 94.44,
+  "posted_mmio_write_ns": 84.51,
+  "total_voxel_blocks_streamed": 536,
+  "fpga_passed_blocks": 536,
+  "pruned_percentage": 0.0,
+  "fpga_bar0_p50_us_per_4kb": 87.02,
+  "fpga_bar0_p99_us_per_4kb": 100.295,
+  "cpu_voxel_eval_us_per_4kb": 23.526,
+  "fpga_vs_cpu_speedup_x": 0.3,
+  "hardware_register_determinism": true,
+  "memory_footprint_kb": 0.25,
+  "control_mrtx1133_protocolA_pucker_rmsd_A": 0.418,
+  "control_mrtx1133_protocolA_affinity_kcal_mol": -14.68,
+  "control_mrtx1133_protocolB_denovo_rmsd_A": 2.453,
+  "control_mrtx1133_protocolB_affinity_kcal_mol": -6.862,
+  "control_benchmark_roc_auc": 1.0,
+  "top_hits_csv": "/home/ubuntu/kras_g12d_biorxiv/top_kras_g12d_hits_audited.csv"
+}
+
+=== TRACK 1: TOP NOVEL SCAFFOLD-HOPPED CHEMBL 34 HITS (TANIMOTO < 0.35) ===
+Compound_ID            Track                                               SMILES     MW  Heavy_Atoms  cLogP   TPSA  HBD  HBA  RotB   QED  SA_Score  ESOL_LogS  Tanimoto_to_MRTX1133  Oral_Bioavail_Score               BBB_Profile  Voxel_Score  Asp12_Voxel_Hits  Clash_Ratio  dG_KRAS_G12D_kcal_mol  dG_KRAS_WT_kcal_mol  ddG_Selectivity_G12D_vs_WT  Ligand_Efficiency_LE  Lipophilic_LE_LLE  Asp12_Dist_A  Glu62_Dist_A  His95_Dist_A  Tyr96_Dist_A Consensus_3Seed_dG
+   CHEMBL51 ChEMBL34_Diverse  O=C(c1ccc(F)cc1)C1CCN(CCn2c(=O)[nH]c3ccccc3c2=O)CC1 395.43           29   2.42  75.17    1    4     5 0.674      2.14      -3.90                 0.083                 0.55 Low (Peripheral PDAC/CRC)        19.25                 8        0.000                -10.500               -6.640                       -3.86                 0.362               5.28          3.07          3.80          6.03          3.57    -10.50 +/- 0.01
+ CHEMBL6668 ChEMBL34_Diverse         CN(C)c1cccc2c(S(=O)(=O)Nc3ccc(C#N)nn3)cccc12 353.41           25   2.37  98.98    1    6     4 0.773      2.49      -3.73                 0.037                 0.55 Low (Peripheral PDAC/CRC)        16.75                 7        0.000                 -9.897               -6.132                       -3.77                 0.396               4.89          3.38          4.48          5.38          2.87     -9.93 +/- 0.03
+ CHEMBL7490 ChEMBL34_Diverse        Cc1c(NC(=O)COc2ccc3ccccc3c2)ccc2nc(N)nc(N)c12 373.42           28   3.27 116.15    3    6     4 0.505      2.20      -4.48                 0.034                 0.55 Low (Peripheral PDAC/CRC)        16.00                 6        0.000                 -9.778               -6.357                       -3.42                 0.349               3.90          2.85          2.97          4.61          3.94     -9.74 +/- 0.02
+ CHEMBL6727 ChEMBL34_Diverse       CCN(CC)c1cccnc1N1CCN(C(=O)c2cc3ccccc3[nH]2)CC1 377.49           28   3.37  55.47    1    4     5 0.741      2.37      -4.37                 0.069                 0.55                  Moderate        17.80                 8        0.036                 -9.741               -5.593                       -4.15                 0.348               3.77          5.69          5.19          5.74          2.81     -9.68 +/- 0.06
+ CHEMBL7532 ChEMBL34_Diverse CC(C)(C)C(=O)c1cccnc1N1CCN(C(=O)c2cc3ccccc3[nH]2)CC1 390.49           29   3.75  69.30    1    4     3 0.692      2.38      -4.81                 0.070                 0.55                  Moderate        16.25                 6        0.000                 -9.541               -6.265                       -3.28                 0.329               3.24          5.06          3.08          5.54          4.18     -9.52 +/- 0.02
+
+=== TRACK 2: TOP ORAL-OPTIMIZED SWITCH-II ANALOGS (MW <= 500 Da) ===
+ Compound_ID               Track                                                           SMILES     MW  Heavy_Atoms  cLogP  TPSA  HBD  HBA  RotB   QED  SA_Score  ESOL_LogS  Tanimoto_to_MRTX1133  Oral_Bioavail_Score               BBB_Profile  Voxel_Score  Asp12_Voxel_Hits  Clash_Ratio  dG_KRAS_G12D_kcal_mol  dG_KRAS_WT_kcal_mol  ddG_Selectivity_G12D_vs_WT  Ligand_Efficiency_LE  Lipophilic_LE_LLE  Asp12_Dist_A  Glu62_Dist_A  His95_Dist_A  Tyr96_Dist_A Consensus_3Seed_dG
+OIK-G12D-009 Oral_Switch2_Series      CN1CCC[C@H]1COc1nc2c(c(N3CC(F)CNC3)n1)CCN(c1cccc3ccccc13)C2 476.60           35   3.37 56.76    1    7     5 0.606      3.86      -4.93                 0.058                 0.55 Low (Peripheral PDAC/CRC)        17.75                 6        0.000                -11.290               -6.966                       -4.32                 0.323               4.91          3.43          2.94          2.91          2.83    -11.26 +/- 0.03
+OIK-G12D-011 Oral_Switch2_Series      CN1CCC[C@H]1COc1nc2c(c(N3CCN(C)CC3)n1)CCN(c1cccc3ccccc13)C2 472.64           35   3.42 47.97    0    7     5 0.564      3.19      -4.93                 0.063                 0.55 Low (Peripheral PDAC/CRC)        13.00                 3        0.000                -10.430               -7.008                       -3.42                 0.298               4.23          3.24          2.82          3.10          2.86    -10.59 +/- 0.12
+OIK-G12D-003 Oral_Switch2_Series       CC1CN(c2nc(OC[C@@H]3CCCN3C)nc3c2CCN(c2cccc4ccccc24)C3)CCN1 472.64           35   3.46 56.76    1    7     5 0.610      3.61      -4.96                 0.059                 0.55 Low (Peripheral PDAC/CRC)        17.75                 6        0.000                -10.420               -6.729                       -3.69                 0.298               4.18          2.62          3.45          2.66          2.87    -10.53 +/- 0.08
+OIK-G12D-001 Oral_Switch2_Series   CN1CCC[C@H]1COc1nc2c(c(N3CC4CCC(C3)N4)n1)CCN(c1cccc3ccccc13)C2 484.65           36   3.61 56.76    1    7     5 0.594      4.62      -5.12                 0.061                 0.55 Low (Peripheral PDAC/CRC)         6.10                 0        0.059                -10.350               -7.385                       -2.96                 0.287               3.98          3.23          2.95          2.71          2.77    -10.35 +/- 0.04
+OIK-G12D-007 Oral_Switch2_Series FC1=CC=CC2=C1C=CC=C2N3CCC4=C(C3)N=C(OC[C@@H]5CCCN5C)N=C4N6CCNCC6 476.60           35   3.21 56.76    1    7     5 0.607      3.35      -4.83                 0.082                 0.55 Low (Peripheral PDAC/CRC)        17.75                 6        0.000                 -9.603               -6.915                       -2.69                 0.274               3.83          2.87          4.06          4.86          3.71     -9.59 +/- 0.02

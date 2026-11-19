@@ -1,0 +1,23 @@
+; GROMACS 500 ns Explicit-Solvent NPT Production Run (AMBER ff14SB + TIP3P)
+integrator               = md
+dt                       = 0.002       ; 2 fs timestep
+nsteps                   = 250000000   ; 500 ns total trajectory
+nstxout-compressed       = 50000       ; save coordinates every 100 ps
+nstenergy                = 5000
+continuation             = yes
+constraint_algorithm     = lincs
+constraints              = h-bonds
+cutoff-scheme            = Verlet
+rcoulomb                 = 1.0
+rvdw                     = 1.0
+coulombtype              = PME
+tcoupl                   = V-rescale
+tc-grps                  = Protein_LIG Water_and_ions
+tau_t                    = 0.1     0.1
+ref_t                    = 310     310
+pcoupl                   = Parrinello-Rahman
+pcoupltype               = isotropic
+tau_p                    = 2.0
+ref_p                    = 1.0
+compressibility          = 4.5e-5
+pbc                      = xyz
