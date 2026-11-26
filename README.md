@@ -18,3 +18,10 @@ Open-source hardware-gated deterministic pipeline, direct userspace Xilinx Ultra
 
 ## Disclaimer
 All results represent validated userspace BAR0 hardware characterization and unvalidated *in silico* computational docking candidates. No wet-lab synthesis or biochemical assays were performed.
+
+## Zero-Integration 72-Hour Dual-Target Selectivity Sprint
+Computational chemistry teams do not need to provision AWS F2 instances or configure PCIe BAR0 drivers. Oikonomia runs custom dual-target selectivity screens inside our isolated, single-tenant hardware vault:
+
+1. **Submit Target Inputs:** Email two public target PDB IDs (on-target vs. off-target) and your `SMILES` library to `contact@oikonomia-platform.com`.
+2. **Private Vault Execution:** Automated PAINS/Brenk triage, `87.02 µs` BAR0 spatial voxel screening (`6 W` steady-state), and multi-seed consensus docking execute inside Oikonomia's air-gapped AWS F2 enclave.
+3. **Cryptographically Signed Dossier:** Receive ranked selectivity candidates ($\Delta\Delta G$, polar contact geometry, PyMOL complexes) and `SHA-256` hardware verification receipts within 72 hours (`$7,500–$12,000` flat sprint via AWS Marketplace Private Offer or invoice).
